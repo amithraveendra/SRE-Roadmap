@@ -54,17 +54,7 @@ Some fun commands - 
 
 **Check Process Trees:** Run `pstree -p` to see how every single process on your machine traces its lineage back to `systemd` (PID 1).
 
-\
-\
-\
-\
-\
-\
-\
-\
-\
-\
-\
+
 
 
 **The 4 Stages of the Linux Boot Process:**
@@ -118,9 +108,6 @@ On modern Linux distributions, this is `systemd`, and it always runs as **PID 1*
 - **Dependency Resolution:** `systemd` looks at target files (like `multi-user.target` or `graphical.target`) and starts system services (like network managers, SSH daemons, and display managers) concurrently to speed up boot times.
 
 - **The Mother of All Processes:** Every single process that runs on your system from this point forward is a direct or indirect child of PID 1.
-
-\
-\
 
 
 **Explore /boot directory !!!**
