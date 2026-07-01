@@ -57,7 +57,7 @@ Some fun commands - 
 
 
 
-**The 4 Stages of the Linux Boot Process:**
+## **The 4 Stages of the Linux Boot Process:**
 
 **_\[Hardware/BIOS/UEFI] ➔ \[Bootloader (GRUB)] ➔ \[Kernel & Initramfs] ➔ \[Init System (Systemd)]_**
 
